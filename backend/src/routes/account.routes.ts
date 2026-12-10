@@ -1,4 +1,5 @@
-﻿import { Router } from 'express'
+import { MongoRateLimitStore } from '../services/rateLimitStore.js'
+import { Router } from 'express'
 import rateLimit from 'express-rate-limit'
 
 import {
@@ -15,6 +16,7 @@ import { requireTrustedOrigin } from '../middleware/requireTrustedOrigin.js'
 const router = Router()
 
 const limiter = rateLimit({
+  store: new MongoRateLimitStore('account.routes-limiter'),
   windowMs: 15 * 60 * 1000,
   limit: 10,
   standardHeaders: 'draft-8',

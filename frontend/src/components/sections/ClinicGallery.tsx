@@ -150,7 +150,7 @@ export default function ClinicGallery() {
 
         {/* Bento gallery */}
 
-        <div className="grid auto-rows-[220px] grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid auto-rows-[240px] grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
 
           {gallery.map((image, index) => (
 
@@ -172,7 +172,7 @@ export default function ClinicGallery() {
               }}
               className={`group relative isolate overflow-hidden rounded-[2rem] bg-primary text-left ${
                 index === 0
-                  ? 'sm:col-span-2 sm:row-span-2'
+                  ? 'sm:col-span-2 lg:row-span-2'
                   : ''
               }`}
             >

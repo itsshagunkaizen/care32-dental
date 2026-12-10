@@ -1,4 +1,5 @@
-﻿import { validateProductionEnvironment } from './config/production.js'
+import { MongoRateLimitStore } from './services/rateLimitStore.js'
+import { validateProductionEnvironment } from './config/production.js'
 import { mountFrontend } from './config/frontend.js'
 import { productionSecurity } from './config/security.js'
 import { requestSecurity, requireJson } from './middleware/requestSecurity.js'
@@ -53,6 +54,7 @@ app.use(
 )
 
 const apiLimiter = rateLimit({
+  store: new MongoRateLimitStore('app-apiLimiter'),
   windowMs: 15 * 60 * 1000,
   limit: 100,
   standardHeaders: 'draft-8',
@@ -67,9 +69,9 @@ app.use('/api', apiLimiter)
 
 app.use(cookieParser())
 app.use(requestSecurity)
-app.use(requireJson)
+app.use('/api', requireJson)
 app.use(express.json({ limit: '16kb' }))
-app.use(rejectUnsafeInput)
+app.use('/api', rejectUnsafeInput)
 
 app.use(
   express.urlencoded({
@@ -78,7 +80,7 @@ app.use(
   })
 )
 
-app.get('/', (_req, res) => {
+app.get('/api', (_req, res) => {
   res.status(200).json({
     success: true,
     name: 'Care 32 Dental Clinic API',
@@ -108,7 +110,7 @@ app.use('/api/account', accountRoutes)
 
 app.use('/api/schedule', scheduleRoutes)
 
-if (env.NODE_ENV === 'production') {
+if (env.NODE_ENV === 'production' && process.env.SERVERLESS_MODE !== 'true') {
   mountFrontend(app)
 }
 
@@ -116,6 +118,7 @@ app.use(notFound)
 app.use(errorHandler)
 
 export default app
+
 
 
 

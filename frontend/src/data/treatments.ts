@@ -1,5 +1,4 @@
-
-export type TreatmentCategory =
+﻿export type TreatmentCategory =
   | 'General'
   | 'Cosmetic'
   | 'Restorative'
@@ -24,93 +23,83 @@ export const categories = [
 
 export const treatments: Treatment[] = [
   {
-    id: 'general-dentistry',
-    name: 'General Dentistry',
-    category: 'General',
-    icon: 'stethoscope',
-    description:
-      'Routine examinations and preventive care for your oral health.',
-    details:
-      'General dentistry focuses on assessing oral health, identifying dental concerns and planning appropriate preventive or restorative care.',
-  },
-  {
     id: 'root-canal',
     name: 'Root Canal Treatment',
     category: 'Restorative',
     icon: 'shield',
-    description:
-      'Treatment options for infected or damaged dental pulp.',
-    details:
-      'Root canal treatment may help preserve a natural tooth by removing infected or damaged pulp and sealing the treated root canals.',
+    description: 'Treatment aimed at preserving infected or damaged teeth.',
+    details: 'Root canal treatment removes infected or damaged pulp and seals the root canals to help preserve the natural tooth.',
   },
   {
-    id: 'teeth-whitening',
-    name: 'Teeth Whitening',
+    id: 'tooth-extraction',
+    name: 'Tooth Extraction',
+    category: 'General',
+    icon: 'heart',
+    description: 'Tooth removal with attention to patient comfort.',
+    details: 'Extraction may be recommended when a tooth cannot be restored. Appropriate anaesthesia and aftercare are discussed during consultation.',
+  },
+  {
+    id: 'cosmetic-fillings',
+    name: 'Cosmetic Fillings',
     category: 'Cosmetic',
-    icon: 'sparkles',
-    description:
-      'Explore professional options for improving tooth colour.',
-    details:
-      'Professional whitening can help reduce certain types of tooth discolouration. Suitability depends on your dental health and the cause of staining.',
+    icon: 'layers',
+    description: 'Tooth-coloured restorations for damaged teeth.',
+    details: 'Tooth-coloured fillings can restore damaged tooth structure while maintaining a natural appearance.',
+  },
+  {
+    id: 'gum-treatment',
+    name: 'Gum Disease Treatment',
+    category: 'General',
+    icon: 'brush',
+    description: 'Care for gum inflammation and periodontal concerns.',
+    details: 'Treatment depends on the condition of the gums and may include professional cleaning and periodontal care.',
+  },
+  {
+    id: 'ceramic-crowns',
+    name: 'Ceramic Crowns',
+    category: 'Restorative',
+    icon: 'crown',
+    description: 'Natural-looking restorations for damaged teeth.',
+    details: 'Ceramic crowns may help restore the shape, function and appearance of damaged teeth.',
   },
   {
     id: 'dental-implants',
     name: 'Dental Implants',
     category: 'Restorative',
     icon: 'layers',
-    description:
-      'Explore treatment options for replacing missing teeth.',
-    details:
-      'Dental implants are one option for replacing missing teeth. A clinical assessment is required to evaluate bone health and individual suitability.',
+    description: 'Explore options for replacing missing teeth.',
+    details: 'Dental implant suitability depends on oral health, bone condition and individual clinical assessment.',
+  },
+  {
+    id: 'teeth-whitening',
+    name: 'Teeth Whitening',
+    category: 'Cosmetic',
+    icon: 'sparkles',
+    description: 'Professional options for improving tooth colour.',
+    details: 'Whitening may reduce certain types of tooth discolouration. Results and suitability vary between patients.',
+  },
+  {
+    id: 'smile-makeover',
+    name: 'Smile Makeover',
+    category: 'Cosmetic',
+    icon: 'wand',
+    description: 'Personalised planning for aesthetic dental improvements.',
+    details: 'A smile makeover involves evaluating dental appearance and discussing suitable cosmetic treatment options.',
   },
   {
     id: 'orthodontics',
-    name: 'Braces & Aligners',
+    name: 'Dental Braces',
     category: 'Orthodontics',
     icon: 'smile',
-    description:
-      'Treatment options for improving dental alignment.',
-    details:
-      'Orthodontic treatment addresses tooth alignment and certain bite concerns. Treatment options depend on individual clinical requirements.',
+    description: 'Treatment options for dental alignment.',
+    details: 'Orthodontic assessment helps determine appropriate treatment for tooth alignment and bite concerns.',
   },
   {
-    id: 'children-dentistry',
-    name: "Children's Dentistry",
+    id: 'dental-xray',
+    name: 'Dental X-Ray',
     category: 'General',
-    icon: 'heart',
-    description:
-      'Dental care tailored to the needs of younger patients.',
-    details:
-      'Children’s dental care includes oral health assessments, preventive guidance and age-appropriate treatment planning.',
-  },
-  {
-    id: 'cleaning',
-    name: 'Scaling & Polishing',
-    category: 'General',
-    icon: 'brush',
-    description:
-      'Professional cleaning to support healthy teeth and gums.',
-    details:
-      'Scaling removes plaque and hardened deposits from teeth. Polishing may help remove certain surface stains.',
-  },
-  {
-    id: 'crowns-bridges',
-    name: 'Crowns & Bridges',
-    category: 'Restorative',
-    icon: 'crown',
-    description:
-      'Restorative options for damaged or missing teeth.',
-    details:
-      'Crowns and bridges may help restore tooth structure, appearance and function, depending on the condition of the supporting teeth.',
-  },
-  {
-    id: 'smile-design',
-    name: 'Smile Design',
-    category: 'Cosmetic',
-    icon: 'wand',
-    description:
-      'Individualized planning for aesthetic dental improvements.',
-    details:
-      'Smile design involves evaluating dental appearance and discussing suitable aesthetic treatment options based on oral health and patient preferences.',
+    icon: 'stethoscope',
+    description: 'Diagnostic imaging to support dental assessment.',
+    details: 'Dental X-rays may help identify concerns that are not visible during a routine clinical examination.',
   },
 ]

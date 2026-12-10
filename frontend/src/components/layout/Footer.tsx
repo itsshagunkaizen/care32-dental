@@ -1,4 +1,4 @@
-﻿import { Link } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { ShieldCheck as PortalShield, ArrowUpRight as PortalArrow } from 'lucide-react'
 import {
   ArrowUpRight,
@@ -43,13 +43,14 @@ export default function Footer() {
               aria-label="Care 32 Dental Clinic home"
               className="inline-block"
             >
-              <span className="block font-heading text-4xl">
-                Care <span className="text-mint">32</span>
-              </span>
-
-              <span className="mt-1 block text-[10px] font-semibold tracking-[0.3em] text-mint">
-                DENTAL CLINIC
-              </span>
+              <div className="inline-flex rounded-2xl bg-ivory p-4">
+                <img
+                  src="/logo/care32-logo.png"
+                  alt="Care 32 Dental Clinic"
+                  loading="lazy"
+                  className="h-20 w-auto max-w-full object-contain"
+                />
+              </div>
             </a>
 
             <p className="mt-6 max-w-xs text-sm leading-7 text-white/65">
@@ -63,7 +64,7 @@ export default function Footer() {
             </p>
 
             <p className="mt-1 text-xs text-white/60">
-              {clinic.doctor.qualifications.join(' Â· ')}
+              {clinic.doctor.qualifications.join(' · ')}
             </p>
 
             <div className="mt-6 flex gap-3">
@@ -206,6 +207,31 @@ export default function Footer() {
 
         </div>
 
+        <div className="mt-10 border-t border-white/10 pt-8">
+          <h3 className="mb-4 font-semibold text-mint">Clinic Hours</h3>
+          <div className="grid gap-4 sm:grid-cols-3">
+            {clinic.timings.map((timing) => (
+              <div key={timing.day}>
+                <p className="text-sm font-semibold">{timing.day}</p>
+                <p className="mt-1 text-sm text-white/65">{timing.hours}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-8 flex flex-wrap gap-6 text-sm text-white/65">
+          <Link to="/privacy" className="hover:text-mint">Privacy Policy</Link>
+          <Link to="/terms" className="hover:text-mint">Appointment Terms</Link>
+          <a
+            href="https://search.google.com/local/writereview?placeid=ChIJRTfEnE_bDTkRXGOEw-U8Mlk"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-mint"
+          >
+            Share Your Feedback
+          </a>
+        </div>
+
         {/* Medical information notice */}
 
         <div className="mt-12 rounded-xl border border-white/10 p-5">
@@ -225,7 +251,7 @@ export default function Footer() {
         <div className="mt-8 flex flex-col justify-between gap-4 border-t border-white/10 pt-7 text-xs text-white/50 sm:flex-row">
 
           <p>
-            Â© {year} {clinic.name}. All rights reserved.
+            © {year} {clinic.name}. All rights reserved.
           </p>
 
           <p>

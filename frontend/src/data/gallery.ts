@@ -1,4 +1,3 @@
-
 export interface GalleryImage {
   id: number
   title: string
@@ -10,37 +9,23 @@ export interface GalleryImage {
 export const gallery: GalleryImage[] = [
   {
     id: 1,
-    title: 'Treatment Room',
-    description: 'A space dedicated to dental consultations and care.',
-    src: '',
-    alt: 'Care 32 Dental Clinic treatment room',
+    title: 'Our Treatment Room',
+    description: 'A look inside Care 32 Dental Clinic.',
+    src: '/images/clinic-interior-01.webp',
+    alt: 'Dental treatment room at Care 32 Dental Clinic',
   },
   {
     id: 2,
-    title: 'Reception',
-    description: 'Your first stop at Care 32 Dental Clinic.',
-    src: '',
-    alt: 'Care 32 Dental Clinic reception',
+    title: 'Dental Care Facilities',
+    description: 'Our dental chair and clinical treatment area.',
+    src: '/images/clinic-interior-02.webp',
+    alt: 'Dental chair and equipment at Care 32 Dental Clinic',
   },
   {
     id: 3,
-    title: 'Patient Lounge',
-    description: 'A welcoming space for patients.',
-    src: '',
-    alt: 'Care 32 Dental Clinic waiting area',
-  },
-  {
-    id: 4,
-    title: 'Dental Equipment',
-    description: 'A closer look at our clinical facilities.',
-    src: '',
-    alt: 'Care 32 Dental Clinic dental equipment',
-  },
-  {
-    id: 5,
-    title: 'Our Clinic',
-    description: 'Explore Care 32 Dental Clinic.',
-    src: '',
-    alt: 'Care 32 Dental Clinic interior',
+    title: 'Visit Our Clinic',
+    description: 'Find us in Model Town, Panipat.',
+    src: '/images/clinic-exterior.webp',
+    alt: 'Entrance of Care 32 Dental Clinic in Panipat',
   },
 ]

@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import {
@@ -126,7 +126,14 @@ export default function AdminActivate() {
           </div>
 
           <h1 className="mt-4 font-heading text-3xl text-primary">
-            CARE 32
+            <span className="inline-flex max-w-full items-center justify-center rounded-xl bg-ivory px-3 py-2">
+  <img
+    src="/logo/care32-logo.png"
+    alt="Care 32 Dental Clinic"
+    className="h-12 w-auto max-w-full object-contain"
+    decoding="async"
+  />
+</span>
           </h1>
 
           <p className="mt-2 text-xs tracking-widest text-primary/60">

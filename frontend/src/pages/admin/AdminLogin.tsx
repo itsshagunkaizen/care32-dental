@@ -1,4 +1,4 @@
-﻿import { useState, useRef } from 'react'
+import { useState, useRef } from 'react'
 import type { FormEvent } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import { motion } from 'motion/react'
@@ -74,7 +74,14 @@ export default function AdminLogin() {
           <ShieldCheck size={60} className="mb-8 text-mint" />
 
           <p className="text-xs font-semibold tracking-[0.3em] text-mint">
-            CARE 32 DENTAL CLINIC
+            <span className="inline-flex max-w-full items-center justify-center rounded-xl bg-ivory px-3 py-2">
+  <img
+    src="/logo/care32-logo.png"
+    alt="Care 32 Dental Clinic"
+    className="h-12 w-auto max-w-full object-contain"
+    decoding="async"
+  />
+</span>
           </p>
 
           <h1 className="mt-6 font-heading text-5xl leading-tight lg:text-7xl">

@@ -1,4 +1,4 @@
-﻿import StaffPasswordReset from '../../components/admin/StaffPasswordReset'
+import StaffPasswordReset from '../../components/admin/StaffPasswordReset'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
@@ -237,7 +237,14 @@ export default function AdminStaff() {
             <ShieldCheck size={30} className="text-mint" />
 
             <div>
-              <h1 className="font-heading text-2xl">Care 32</h1>
+              <h1 className="font-heading text-2xl"><span className="inline-flex max-w-full items-center justify-center rounded-xl bg-ivory px-3 py-2">
+  <img
+    src="/logo/care32-logo.png"
+    alt="Care 32 Dental Clinic"
+    className="h-12 w-auto max-w-full object-contain"
+    decoding="async"
+  />
+</span></h1>
               <p className="text-xs text-white/60">
                 Super Admin Workspace
               </p>

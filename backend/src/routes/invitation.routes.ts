@@ -1,4 +1,5 @@
-﻿import { Router } from 'express'
+import { MongoRateLimitStore } from '../services/rateLimitStore.js'
+import { Router } from 'express'
 import rateLimit from 'express-rate-limit'
 
 import {
@@ -22,6 +23,7 @@ import {
 const router = Router()
 
 const invitationLimiter = rateLimit({
+  store: new MongoRateLimitStore('invitation.routes-invitationLimiter'),
   windowMs: 15 * 60 * 1000,
   limit: 20,
   standardHeaders: 'draft-8',

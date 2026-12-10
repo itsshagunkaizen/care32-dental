@@ -1,4 +1,4 @@
-﻿import { CalendarClock as SchedulingIcon } from 'lucide-react'
+import { CalendarClock as SchedulingIcon } from 'lucide-react'
 import { Settings } from 'lucide-react'
 import { ChartNoAxesColumn } from 'lucide-react'
 import { useState } from 'react'
@@ -143,7 +143,14 @@ export default function DashboardLayout({ children }: Props) {
           <ShieldCheck size={32} className="shrink-0 text-mint" />
 
           <div className={collapsed ? 'lg:hidden' : ''}>
-            <h2 className="font-heading text-2xl">Care 32</h2>
+            <h2 className="font-heading text-2xl"><span className="inline-flex max-w-full items-center justify-center rounded-xl bg-ivory px-3 py-2">
+  <img
+    src="/logo/care32-logo.png"
+    alt="Care 32 Dental Clinic"
+    className="h-12 w-auto max-w-full object-contain"
+    decoding="async"
+  />
+</span></h2>
             <p className="mt-1 text-[10px] tracking-widest text-mint">
               CLINIC WORKSPACE
             </p>

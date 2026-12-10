@@ -135,6 +135,7 @@ export default function Contact() {
               </div>
 
               {/* Email */}
+{clinic.contact.email && (
 
               <div className="flex items-start gap-4">
 
@@ -163,7 +164,8 @@ export default function Contact() {
 
               </div>
 
-              {/* Clinic timings */}
+              )}
+{/* Clinic timings */}
 
               <div className="flex items-start gap-4">
 
@@ -240,7 +242,7 @@ export default function Contact() {
 
           </motion.div>
 
-          {/* Google Maps */}
+          {/* Google Maps and clinic exterior */}
 
           <motion.div
             initial={
@@ -255,6 +257,18 @@ export default function Contact() {
             }}
             className="flex min-h-[450px] flex-col overflow-hidden rounded-[2rem] border border-primary/10 bg-ivory"
           >
+
+            <figure className="relative h-64 overflow-hidden">
+              <img
+                src="/images/clinic-exterior.webp"
+                alt="Care 32 Dental Clinic entrance"
+                loading="lazy"
+                className="h-full w-full object-contain bg-ivory"
+              />
+              <figcaption className="absolute bottom-0 inset-x-0 bg-primary/85 px-5 py-3 text-sm text-white">
+                Our clinic entrance
+              </figcaption>
+            </figure>
 
             <div className="relative flex min-h-[350px] flex-1 items-center justify-center overflow-hidden">
 

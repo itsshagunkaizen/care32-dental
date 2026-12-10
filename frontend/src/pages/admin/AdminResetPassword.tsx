@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import axios from 'axios'
 import { ShieldCheck, Lock, CheckCircle2 } from 'lucide-react'
@@ -78,7 +78,14 @@ export default function AdminResetPassword() {
         <ShieldCheck size={38} className="text-primary" />
 
         <p className="mt-4 text-xs tracking-widest text-primary">
-          CARE 32 SECURE WORKSPACE
+          <span className="inline-flex max-w-full items-center justify-center rounded-xl bg-ivory px-3 py-2">
+  <img
+    src="/logo/care32-logo.png"
+    alt="Care 32 Dental Clinic"
+    className="h-12 w-auto max-w-full object-contain"
+    decoding="async"
+  />
+</span>
         </p>
 
         <h1 className="mt-4 font-heading text-3xl text-primary">

@@ -1,4 +1,4 @@
-﻿
+
 export interface ClinicTiming {
   day: string
   hours: string
@@ -13,7 +13,7 @@ export const clinic = {
     qualifications: ['BDS', 'MIDA'],
     institution: 'Government Dental College (GDC), PGI Rohtak',
     designation: 'Dental Surgeon',
-    image: '',
+    image: '/images/doctor-ruchi.webp',
     experience: null,
     biography: '',
     achievements: [],
@@ -35,7 +35,11 @@ export const clinic = {
     directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Care32+Dental+Clinic+Panipat&destination_place_id=ChIJRTfEnE_bDTkRXGOEw-U8Mlk',
   },
 
-  timings: [] as ClinicTiming[],
+  timings: [
+    { day: 'Monday - Saturday', hours: '10:00 AM - 2:00 PM' },
+    { day: 'Evening', hours: '5:00 PM - 8:00 PM' },
+    { day: 'Sunday', hours: '10:00 AM - 2:00 PM' },
+  ] as ClinicTiming[],
 
   socialLinks: {
     instagram: '',

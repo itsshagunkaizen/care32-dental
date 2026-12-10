@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "care32-dental",
   "version": "1.0.0",
   "private": true,
@@ -9,5 +9,8 @@
     "start": "npm run start --prefix backend",
     "check": "npm run lint --prefix frontend && npm run typecheck --prefix backend",
     "verify:indexes": "npm run verify:indexes --prefix backend"
+  },
+  "dependencies": {
+    "@netlify/aws-lambda-compat": "^3.0.0"
   }
 }

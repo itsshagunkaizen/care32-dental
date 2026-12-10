@@ -154,6 +154,9 @@ export default function Doctor() {
                   <p className="mt-2 text-sm leading-6 text-ink/70">
                     {clinic.doctor.qualifications.join(', ')}
                   </p>
+                  <p className="mt-2 text-sm leading-6 text-ink/70">
+                    {clinic.doctor.institution}
+                  </p>
                 </div>
               </div>
             </div>
@@ -170,6 +173,51 @@ export default function Doctor() {
 
           </motion.div>
         </div>
+
+        <motion.div
+          initial={reduceMotion ? false : { opacity: 0, y: 25 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: reduceMotion ? 0 : 0.6 }}
+          className="mt-16 grid overflow-hidden rounded-[2rem] border border-primary/10 bg-ivory lg:grid-cols-2"
+        >
+          <div className="relative min-h-[320px] overflow-hidden">
+            <img
+              src="/images/doctor-at-work.webp"
+              alt="Dr. Ruchi S Jangra providing dental care"
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+          </div>
+
+          <div className="flex flex-col justify-center p-8 lg:p-12">
+            <p className="text-xs font-bold tracking-[0.2em] text-primary-light">
+              CARE IN ACTION
+            </p>
+
+            <h3 className="mt-4 font-heading text-3xl text-primary md:text-4xl">
+              Personalised care.
+              <span className="block italic text-primary-light">
+                Every smile matters.
+              </span>
+            </h3>
+
+            <p className="mt-5 leading-8 text-ink/70">
+              Our approach focuses on understanding your dental
+              concerns, discussing suitable treatment options
+              and supporting informed decisions about your oral health.
+            </p>
+
+            <a
+              href="#appointment"
+              className="mt-7 inline-flex items-center gap-2 font-semibold text-primary"
+            >
+              Plan Your Consultation
+              <ArrowUpRight size={18} />
+            </a>
+          </div>
+        </motion.div>
 
         {/* Professional values */}
 

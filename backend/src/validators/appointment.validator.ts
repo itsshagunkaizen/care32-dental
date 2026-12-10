@@ -1,15 +1,25 @@
-﻿import { z } from 'zod'
+import { z } from 'zod'
 import { getIndiaClock } from '../services/schedule.service.js'
 
 export const appointmentSchema = z.strictObject({
   treatment: z.enum([
     'General Consultation',
     'Dental Pain',
+    'Root Canal Treatment',
+    'Tooth Extraction',
+    'Cosmetic Fillings',
+    'Gum Disease Treatment',
+    'Ceramic Crowns',
+    'Dental Implants',
+    'Teeth Whitening',
+    'Smile Makeover',
+    'Dental Braces',
+    'Dental X-Ray',
+    'Other',
     'Scaling & Polishing',
     'Root Canal Consultation',
     'Cosmetic Consultation',
     'Orthodontic Consultation',
-    'Other',
   ]),
 
   date: z.iso.date().refine(

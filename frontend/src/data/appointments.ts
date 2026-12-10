@@ -11,10 +11,16 @@ export const appointmentSteps = [
 export const appointmentTreatments = [
   'General Consultation',
   'Dental Pain',
-  'Scaling & Polishing',
-  'Root Canal Consultation',
-  'Cosmetic Consultation',
-  'Orthodontic Consultation',
+  'Root Canal Treatment',
+  'Tooth Extraction',
+  'Cosmetic Fillings',
+  'Gum Disease Treatment',
+  'Ceramic Crowns',
+  'Dental Implants',
+  'Teeth Whitening',
+  'Smile Makeover',
+  'Dental Braces',
+  'Dental X-Ray',
   'Other',
 ]
 

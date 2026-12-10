@@ -1,3 +1,4 @@
+import { clinic } from '../../data/clinic'
 
 import { motion, useReducedMotion } from 'motion/react'
 import {
@@ -85,31 +86,17 @@ export default function Hero() {
           className="relative"
         >
 
-          <div className="relative flex min-h-[420px] items-center justify-center overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-primary to-primary-light p-10 lg:min-h-[550px]">
-
-            <div className="absolute h-80 w-80 rounded-full border border-white/10" />
-            <div className="absolute h-96 w-96 rounded-full border border-white/10" />
-
-            <svg
-              viewBox="0 0 80 90"
-              className="relative w-48 text-mint drop-shadow-2xl sm:w-60"
-              aria-hidden="true"
-            >
-              <path
-                d="M40 12 C15 -1 2 18 12 42 C18 57 19 79 29 79 C36 79 32 54 40 54 C48 54 44 79 51 79 C61 79 62 57 68 42 C78 18 65 -1 40 12Z"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.5"
-              />
-            </svg>
-
-            <div className="absolute bottom-20 text-center text-white/70">
-              <p className="text-xs tracking-[0.3em]">
-                CARE 32 DENTAL CLINIC
-              </p>
-            </div>
-
+          <div className="relative h-[460px] overflow-hidden rounded-[2.5rem] bg-mint/30 sm:h-[560px] lg:h-[620px]">
+            <img
+              src={clinic.doctor.image}
+              alt={clinic.doctor.name}
+              fetchPriority="high"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover object-[center_30%]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent" />
           </div>
+
 
           {/* Doctor information card */}
 
