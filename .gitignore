@@ -1,0 +1,36 @@
+﻿# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.production
+!.env.development
+
+# Sensitive files
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Backups
+*.bak
+
+# Logs
+*.log
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp

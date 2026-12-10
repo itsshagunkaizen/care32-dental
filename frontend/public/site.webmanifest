@@ -1,0 +1,16 @@
+﻿{
+  "name": "Care 32 Dental Clinic",
+  "short_name": "Care 32",
+  "description": "Dental care and appointment scheduling in Panipat.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F8F6F0",
+  "theme_color": "#103E43",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
