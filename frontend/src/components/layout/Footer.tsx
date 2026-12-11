@@ -1,84 +1,101 @@
 import { Link } from 'react-router-dom'
-import { Phone, MapPin } from 'lucide-react'
+import { Phone } from 'lucide-react'
 import { clinic } from '../../data/clinic'
 
+const links = [
+  { label: 'Home', href: '#home' },
+  { label: 'Doctor', href: '#doctor' },
+  { label: 'Our Clinic', href: '#clinic' },
+  { label: 'Treatments', href: '#treatments' },
+  { label: 'Contact', href: '#contact' },
+]
+
 export default function Footer() {
+  const year = new Date().getFullYear()
+
   return (
-    <footer className="bg-[#0A153D] px-6 py-14 text-white">
+    <footer className="bg-primary text-white">
 
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto max-w-7xl px-5 py-5 lg:px-10">
 
-        <div className="grid gap-10 md:grid-cols-3">
+        {/* MAIN FOOTER ROW */}
 
-          <div>
-            <a href="#home" className="inline-block rounded-xl bg-white p-3">
+        <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+
+          <a
+            href="#home"
+            aria-label="Care 32 Dental Clinic Home"
+            className="inline-flex items-center gap-3"
+          >
+            <div className="rounded-lg bg-white p-2">
               <img
                 src="/logo/care32-logo.png"
                 alt="Care 32 Dental Clinic"
-                className="h-20 w-auto object-contain"
+                className="h-12 w-auto object-contain"
               />
-            </a>
-
-            <p className="mt-5 text-sm text-white/70">
-              Your Smile, Our Care
-            </p>
-          </div>
-
-          <div>
-            <h3 className="font-heading text-xl">
-              Quick Links
-            </h3>
-
-            <div className="mt-5 flex flex-col gap-3 text-sm text-white/75">
-              <a href="#home">Home</a>
-              <a href="#doctor">Meet Your Dentist</a>
-              <a href="#treatments">Treatments</a>
-              <a href="#clinic">Our Clinic</a>
-              <a href="#appointment">Book Appointment</a>
-              <a href="#contact">Contact</a>
-            </div>
-          </div>
-
-          <div>
-            <h3 className="font-heading text-xl">
-              Visit Our Clinic
-            </h3>
-
-            <div className="mt-5 flex items-start gap-3 text-sm leading-7 text-white/75">
-              <MapPin size={18} className="mt-1 shrink-0" />
-              {clinic.contact.address}
             </div>
 
-            <a
-              href="tel:+919350402378"
-              className="mt-5 flex items-center gap-3 text-sm text-white/80"
-            >
-              <Phone size={17} />
-              +91 93504 02378
-            </a>
-          </div>
+            <span className="text-sm italic text-white/80">
+              {clinic.tagline}
+            </span>
+          </a>
+
+          <nav
+            aria-label="Footer navigation"
+            className="flex flex-wrap items-center gap-x-5 gap-y-2"
+          >
+            {links.map(link => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="text-sm text-white/85 transition hover:text-white hover:underline"
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+
+          <a
+            href={`tel:${clinic.contact.phone}`}
+            className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-white"
+          >
+            <Phone size={16} />
+            +91 93504 02378
+          </a>
 
         </div>
 
-        <p className="mt-10 border-t border-white/10 pt-6 text-xs leading-6 text-white/65">
-          Website information is for general educational purposes
-          and does not replace professional dental examination,
-          diagnosis or treatment.
-        </p>
+        {/* COMPACT LEGAL ROW */}
 
-        <div className="mt-6 flex flex-wrap justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/65">
+        <div className="mt-4 flex flex-col gap-2 border-t border-white/15 pt-3 sm:flex-row sm:items-center sm:justify-between">
 
-          <p>
-            Copyright {new Date().getFullYear()} Care 32 Dental Clinic.
-            All rights reserved.
+          <p className="text-xs leading-5 text-white/75">
+            &copy; {year} Care 32 Dental Clinic. All rights reserved.
           </p>
 
-          <div className="flex gap-5">
-            <Link to="/privacy">Privacy Policy</Link>
-            <Link to="/terms">Appointment Terms</Link>
+          <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs text-white/75">
+
+            <Link
+              to="/privacy"
+              className="hover:text-white hover:underline"
+            >
+              Privacy Policy
+            </Link>
+
+            <Link
+              to="/terms"
+              className="hover:text-white hover:underline"
+            >
+              Appointment Terms
+            </Link>
+
           </div>
 
         </div>
+
+        <p className="mt-2 text-xs leading-5 text-white/65">
+          Website information is for general awareness and does not replace professional dental consultation.
+        </p>
 
       </div>
 

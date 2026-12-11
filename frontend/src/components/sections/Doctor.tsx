@@ -35,7 +35,7 @@ export default function Doctor() {
   return (
     <section
       id="doctor"
-      className="scroll-mt-24 overflow-hidden bg-white py-20 lg:py-28"
+      className="scroll-mt-24 overflow-hidden bg-white py-10 lg:py-14"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
 
@@ -53,7 +53,7 @@ export default function Doctor() {
           <div className="mx-auto mt-5 h-[2px] w-16 bg-gold" />
         </div>
 
-        <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+        <div className="grid items-center gap-6 lg:grid-cols-2 lg:gap-10">
 
           {/* Doctor portrait */}
 
@@ -150,7 +150,7 @@ export default function Doctor() {
                 'At Care 32 Dental Clinic, our focus is on personalized dental care, clear communication and a comfortable experience for every patient.'}
             </p>
 
-            <div className="mt-8 rounded-2xl border border-primary/10 bg-ivory p-6">
+            <div className="mt-5 rounded-2xl border border-primary/10 bg-ivory p-6">
               <div className="flex items-start gap-4">
                 <GraduationCap
                   size={28}
@@ -176,7 +176,7 @@ export default function Doctor() {
               href="#appointment"
               whileHover={reduceMotion ? undefined : { scale: 1.03 }}
               whileTap={reduceMotion ? undefined : { scale: 0.97 }}
-              className="mt-8 inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white"
+              className="mt-5 inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white"
             >
               Schedule a Consultation
               <ArrowUpRight size={18} />
@@ -190,7 +190,7 @@ export default function Doctor() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: reduceMotion ? 0 : 0.6 }}
-          className="mt-16 grid overflow-hidden rounded-[2rem] border border-primary/10 bg-ivory lg:grid-cols-2"
+          className="mt-8 grid overflow-hidden rounded-[2rem] border border-primary/10 bg-ivory lg:grid-cols-2"
         >
           <div className="relative min-h-[320px] overflow-hidden">
             <img

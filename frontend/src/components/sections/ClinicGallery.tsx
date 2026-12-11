@@ -112,13 +112,13 @@ export default function ClinicGallery() {
   return (
     <section
       id="clinic"
-      className="scroll-mt-24 overflow-hidden bg-white py-20 lg:py-28"
+      className="scroll-mt-24 overflow-hidden bg-white py-8 lg:py-10"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
 
         {/* Section heading */}
 
-        <div className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div className="mb-5 flex flex-col justify-between gap-3 lg:flex-row lg:items-end">
 
           <div className="max-w-2xl">
 
@@ -127,14 +127,14 @@ export default function ClinicGallery() {
               EXPLORE OUR CLINIC
             </div>
 
-            <h2 className="mt-6 font-heading text-4xl leading-tight text-primary md:text-6xl">
-              Step inside
-              <span className="block italic text-primary-light">
+            <h2 className="mt-2 font-heading text-3xl leading-tight text-primary md:text-4xl">
+              Step inside  
+              <span className="inline italic text-primary-light">
                 Care 32.
               </span>
             </h2>
 
-            <p className="mt-5 max-w-xl leading-8 text-ink/65">
+            <p className="mt-2 max-w-xl text-sm leading-6 text-ink/65">
               Get to know the space where your dental
               care journey begins.
             </p>
@@ -150,7 +150,7 @@ export default function ClinicGallery() {
 
         {/* Bento gallery */}
 
-        <div className="grid auto-rows-[240px] grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid auto-rows-[170px] grid-cols-2 gap-3 md:auto-rows-[220px] md:grid-cols-3">
 
           {gallery.map((image, index) => (
 
@@ -170,9 +170,9 @@ export default function ClinicGallery() {
                 duration: reduceMotion ? 0 : 0.5,
                 delay: reduceMotion ? 0 : index * 0.08,
               }}
-              className={`group relative isolate overflow-hidden rounded-[2rem] bg-primary text-left ${
+              className={`group relative isolate overflow-hidden rounded-xl bg-primary text-left ${
                 index === 0
-                  ? 'sm:col-span-2 lg:row-span-2'
+                  ? ''
                   : ''
               }`}
             >
@@ -212,7 +212,7 @@ export default function ClinicGallery() {
 
               {/* Expand icon */}
 
-              <div className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-white/15 text-white backdrop-blur-md transition-colors group-hover:bg-white group-hover:text-primary">
+              <div className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-white/15 text-white backdrop-blur-md transition-colors group-hover:bg-white group-hover:text-primary">
 
                 <Maximize2 size={18} />
 
@@ -220,14 +220,14 @@ export default function ClinicGallery() {
 
               {/* Image caption */}
 
-              <div className="absolute inset-x-0 bottom-0 p-6 text-white">
+              <div className="absolute inset-x-0 bottom-0 p-3 text-white">
 
                 <p className="mb-2 text-xs font-semibold tracking-widest text-mint">
                   CARE 32 / 0{index + 1}
                 </p>
 
                 <h3 className={`font-heading ${
-                  index === 0 ? 'text-3xl' : 'text-xl'
+                  'text-base md:text-lg'
                 }`}>
                   {image.title}
                 </h3>
@@ -242,11 +242,11 @@ export default function ClinicGallery() {
 
         {/* Gallery CTA */}
 
-        <div className="mt-10 flex justify-center">
+        <div className="mt-4 flex justify-center">
 
           <button
             onClick={() => setActiveIndex(0)}
-            className="inline-flex items-center gap-3 rounded-full border border-primary/20 px-7 py-4 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
+            className="inline-flex items-center gap-3 rounded-full border border-primary/20 px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
           >
             Explore Full Gallery
             <ArrowUpRight size={18} />

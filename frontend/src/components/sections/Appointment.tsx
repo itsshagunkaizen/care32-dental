@@ -2,8 +2,8 @@ import { Phone, MessageCircle, CalendarDays } from 'lucide-react'
 
 export default function Appointment() {
   return (
-    <section id="appointment" className="px-6 py-20">
-      <div className="mx-auto max-w-5xl rounded-[2rem] bg-primary px-7 py-14 text-center text-white md:px-16 md:py-20">
+    <section id="appointment" className="px-6 py-10">
+      <div className="mx-auto max-w-5xl rounded-[2rem] bg-primary px-7 py-10 text-center text-white md:px-16 md:py-12">
 
         <CalendarDays size={35} className="mx-auto" />
 
@@ -16,7 +16,7 @@ export default function Appointment() {
           your dental consultation at a suitable time.
         </p>
 
-        <div className="mt-9 flex flex-wrap justify-center gap-4">
+        <div className="mt-6 flex flex-wrap justify-center gap-4">
 
           <a
             href="tel:+919350402378"
