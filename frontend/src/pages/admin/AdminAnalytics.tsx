@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import {
   AreaChart,
   Area,
@@ -31,9 +31,9 @@ import {
 } from '../../services/appointmentManagement.service'
 
 const COLORS = [
-  '#C4A574',
+  '#5278AB',
   '#60A5FA',
-  '#1C6268',
+  '#263E78',
   '#E57373',
 ]
 
@@ -246,8 +246,8 @@ export default function AdminAnalytics() {
                       type="monotone"
                       dataKey="total"
                       name="Appointments"
-                      stroke="#103E43"
-                      fill="#B7DED3"
+                      stroke="#101D59"
+                      fill="#DCEAF5"
                       fillOpacity={0.5}
                     />
 
@@ -255,8 +255,8 @@ export default function AdminAnalytics() {
                       type="monotone"
                       dataKey="completed"
                       name="Completed"
-                      stroke="#C4A574"
-                      fill="#C4A574"
+                      stroke="#5278AB"
+                      fill="#5278AB"
                       fillOpacity={0.2}
                     />
 

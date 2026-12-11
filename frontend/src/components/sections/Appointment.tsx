@@ -1,4 +1,4 @@
-﻿import axios from 'axios'
+import axios from 'axios'
 import LiveAppointmentSlots from '../ui/LiveAppointmentSlots'
 import { submitAppointment, getAppointmentError } from '../../services/appointment.service'
 import type { AppointmentReceipt } from '../../services/appointment.service'
@@ -256,7 +256,22 @@ export default function Appointment() {
           </div>
         </div>
 
-        {/* Booking wizard */}
+                <div className="rounded-2xl border border-primary/15 bg-mint/40 p-6 text-primary">
+          <h3 className="text-lg font-bold">
+            Prefer to Book by Phone?
+          </h3>
+          <p className="mt-3 text-sm leading-7">
+            Monday, Wednesday and Friday mornings, and Sundays
+            are available by phone appointment only.
+          </p>
+          <a
+            href={`tel:${clinic.contact.phone}`}
+            className="mt-4 inline-flex rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white"
+          >
+            Call to Book: +91 93504 02378
+          </a>
+        </div>
+{/* Booking wizard */}
 
         <div className="rounded-[2rem] bg-white p-5 text-ink shadow-2xl sm:p-9">
 

@@ -6,7 +6,7 @@ export interface ClinicTiming {
 
 export const clinic = {
   name: 'Care 32 Dental Clinic',
-  tagline: 'Exceptional Care. Confident Smiles.',
+  tagline: 'Your Smile, Our Care',
 
   doctor: {
     name: 'Dr. Ruchi S Jangra',
@@ -14,8 +14,8 @@ export const clinic = {
     institution: 'Government Dental College (GDC), PGI Rohtak',
     designation: 'Dental Surgeon',
     image: '/images/doctor-ruchi.webp',
-    experience: null,
-    biography: '',
+    experience: '9-10 years',
+    biography: 'With 9-10 years of experience, Dr. Ruchi S Jangra provides personalised dental care with an emphasis on patient comfort, clear communication and informed treatment decisions.',
     achievements: [],
   },
 
@@ -36,9 +36,18 @@ export const clinic = {
   },
 
   timings: [
-    { day: 'Monday - Saturday', hours: '10:00 AM - 2:00 PM' },
-    { day: 'Evening', hours: '5:00 PM - 8:00 PM' },
-    { day: 'Sunday', hours: '10:00 AM - 2:00 PM' },
+    {
+      day: 'Monday, Wednesday & Friday',
+      hours: '4:30 PM - 7:30 PM | Morning by phone appointment only',
+    },
+    {
+      day: 'Tuesday, Thursday & Saturday',
+      hours: '10:30 AM - 2:00 PM & 4:30 PM - 7:30 PM',
+    },
+    {
+      day: 'Sunday',
+      hours: 'By phone appointment only',
+    },
   ] as ClinicTiming[],
 
   socialLinks: {

@@ -262,7 +262,7 @@ export default function ClinicGallery() {
         ref={dialogRef}
         aria-labelledby="gallery-title"
         onClose={() => setActiveIndex(null)}
-        className="fixed inset-0 m-auto h-[90dvh] max-h-none w-[95vw] max-w-6xl overflow-hidden rounded-3xl border border-white/10 bg-[#10282B] p-0 text-white shadow-2xl backdrop:bg-black/80 backdrop:backdrop-blur-md"
+        className="fixed inset-0 m-auto h-[90dvh] max-h-none w-[95vw] max-w-6xl overflow-hidden rounded-3xl border border-white/10 bg-[#101D59] p-0 text-white shadow-2xl backdrop:bg-black/80 backdrop:backdrop-blur-md"
       >
 
         {activeImage && (

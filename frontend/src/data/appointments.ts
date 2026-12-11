@@ -1,3 +1,4 @@
+import { treatments } from './treatments'
 
 import type { AppointmentFormData } from '../types/appointment'
 
@@ -11,16 +12,7 @@ export const appointmentSteps = [
 export const appointmentTreatments = [
   'General Consultation',
   'Dental Pain',
-  'Root Canal Treatment',
-  'Tooth Extraction',
-  'Cosmetic Fillings',
-  'Gum Disease Treatment',
-  'Ceramic Crowns',
-  'Dental Implants',
-  'Teeth Whitening',
-  'Smile Makeover',
-  'Dental Braces',
-  'Dental X-Ray',
+  ...treatments.map(treatment => treatment.name),
   'Other',
 ]
 

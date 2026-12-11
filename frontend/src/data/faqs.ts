@@ -10,7 +10,7 @@ export const faqs: FAQItem[] = [
     id: 1,
     question: 'How can I book an appointment?',
     answer:
-      'You can request an appointment through our website booking form. Select your preferred consultation, date and time. Your appointment is subject to confirmation by the clinic.',
+      'Please call +91 93504 02378 to arrange your appointment. Monday, Wednesday and Friday mornings, and Sundays are available by phone appointment only. Online appointment requests, when available, are subject to clinic confirmation.',
   },
   {
     id: 2,

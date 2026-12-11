@@ -134,7 +134,18 @@ export default function Doctor() {
               {clinic.doctor.qualifications.join(' · ')}
             </p>
 
-            <p className="mt-6 text-base leading-8 text-ink/70">
+                        <div className="mt-5 inline-flex items-center gap-3 rounded-2xl border border-primary/10 bg-mint/40 px-5 py-4">
+              <Award size={28} className="text-primary" />
+              <div>
+                <p className="text-xl font-bold text-primary">
+                  {clinic.doctor.experience}
+                </p>
+                <p className="text-xs font-semibold text-primary-light">
+                  Professional Dental Experience
+                </p>
+              </div>
+            </div>
+<p className="mt-6 text-base leading-8 text-ink/70">
               {clinic.doctor.biography ||
                 'At Care 32 Dental Clinic, our focus is on personalized dental care, clear communication and a comfortable experience for every patient.'}
             </p>

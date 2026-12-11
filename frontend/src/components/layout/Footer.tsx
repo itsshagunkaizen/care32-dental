@@ -28,7 +28,7 @@ export default function Footer() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="bg-[#0A2D31] text-white">
+    <footer className="bg-[#0A153D] text-white">
 
       <div className="mx-auto max-w-7xl px-6 pb-8 pt-16 lg:px-10 lg:pt-20">
 
