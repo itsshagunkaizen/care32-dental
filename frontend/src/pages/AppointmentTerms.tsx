@@ -1,10 +1,10 @@
-﻿import { Link } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { ArrowLeft, FileText } from 'lucide-react'
 
 const terms = [
   {
     title: 'Appointment Requests',
-    text: 'Submitting an appointment request does not guarantee a confirmed appointment. The clinic must confirm your appointment.',
+    text: 'Appointments requested by telephone or WhatsApp are subject to confirmation by the clinic.',
   },
   {
     title: 'Availability',
