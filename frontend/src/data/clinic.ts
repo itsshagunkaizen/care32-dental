@@ -38,7 +38,7 @@ export const clinic = {
   timings: [
     {
       day: 'Monday, Wednesday & Friday',
-      hours: '4:30 PM - 7:30 PM | Morning by phone appointment only',
+      hours: '4:30 PM - 7:30 PM | Morning: Appointments by phone call only',
     },
     {
       day: 'Tuesday, Thursday & Saturday',
@@ -46,7 +46,7 @@ export const clinic = {
     },
     {
       day: 'Sunday',
-      hours: 'By phone appointment only',
+      hours: '4:30 PM - 7:30 PM',
     },
   ] as ClinicTiming[],
 
